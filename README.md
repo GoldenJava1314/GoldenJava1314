@@ -2,4 +2,4 @@
 I'm a Java developer preparing for backend engineering roles.
 
 ## 🏅 Certification
-![Oracle Certified Professional, Java SE 11 Developer](./oracle-cert.png)
+[ORACLE Java SE 11證書.pdf](https://github.com/user-attachments/files/22984462/ORACLE.Java.SE.11.pdf)
